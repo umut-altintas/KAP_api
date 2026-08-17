@@ -1,4 +1,4 @@
-# KAP (Kamuyu Aydinlatma Kurumu) API Python Client
+# KAP (Kamuyu Aydinlatma Platformu) API Python Client
 
 Bu proje, **Merkezi Kayıt Kuruluşu (KAP)** tarafından sağlanan API servislerine Python üzerinden erişim sağlamak amacıyla geliştirilmiş basit bir API istemcisidir.
 
