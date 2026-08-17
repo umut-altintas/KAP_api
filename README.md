@@ -1,14 +1,14 @@
-# MKK API Python Client
+# KAP (Kamuyu Aydinlatma Kurumu) API Python Client
 
-Bu proje, **Merkezi Kayıt Kuruluşu (MKK)** tarafından sağlanan API servislerine Python üzerinden erişim sağlamak amacıyla geliştirilmiş basit bir API istemcisidir.
+Bu proje, **Merkezi Kayıt Kuruluşu (KAP)** tarafından sağlanan API servislerine Python üzerinden erişim sağlamak amacıyla geliştirilmiş basit bir API istemcisidir.
 
-Proje; bildirimleri sorgulama, bildirim detaylarına erişme, ek dosyaları indirme, üye bilgilerini alma ve son bildirim indeksini öğrenme gibi temel MKK API işlemlerini kolaylaştırır.
+Proje; bildirimleri sorgulama, bildirim detaylarına erişme, ek dosyaları indirme, üye bilgilerini alma ve son bildirim indeksini öğrenme gibi temel KAP API işlemlerini kolaylaştırır.
 
 ## Özellikler
 
-* MKK API'ye HTTP Basic Authentication ile bağlanma
+* KAP API'ye HTTP Basic Authentication ile bağlanma
 * `.env` dosyasından API kimlik bilgilerinin okunması
-* MKK üye listesini alma
+* KAP üye listesini alma
 * Bildirimleri sorgulama
 * Bildirim detaylarını alma
 * Bildirim ek dosyalarını indirme
@@ -31,7 +31,7 @@ Projede kullanılan temel endpoint'ler aşağıdaki gibidir:
 
 | Endpoint               | Açıklama                              |
 | ---------------------- | ------------------------------------- |
-| `/members`             | MKK üye bilgilerini getirir           |
+| `/members`             | KAP üye bilgilerini getirir           |
 | `/disclosures`         | Bildirimleri sorgular                 |
 | `/disclosureDetail`    | Bildirim detaylarını getirir          |
 | `/downloadAttachment`  | Bildirim ek dosyalarını indirir       |
@@ -48,7 +48,7 @@ Mevcut Python sınıfında aktif olarak kullanılan servisler arasında özellik
 
 # Dikkat
 
-* Bu proje, MKK API servisleri üzerinde çalışmak için hazırlanmış basit bir Python istemcisidir.
+* Bu proje, KAP API servisleri üzerinde çalışmak için hazırlanmış basit bir Python istemcisidir.
 * KAP ile veri yayın sözleşmesi imzalanmadıkça güncel verilere ulaşmak mümkün değildir. Buradan alacağınız veriler Ocak 2023 - Aralık 2023 ile sınırlıdır.
 * KAP api'nin bireysel sözleşmesi bulunmamakta olup kurumsal olmadıkça güncel verilere erişmek mümkün değildir.
 
